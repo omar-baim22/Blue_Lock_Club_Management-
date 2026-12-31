@@ -18,7 +18,7 @@ namespace blolok_club
         {
             setdata(fullName, gender, age, nationality, phone, email, salary);
             Specialty = specialty;
-            club_Id = club_Id;
+            Club_Id = club_Id;
             ID++;
             id = ID;
         }
