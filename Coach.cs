@@ -39,7 +39,7 @@ namespace blolok_club
             Display("coach");
             Console.WriteLine($"ID :{id}.");
             Console.WriteLine($"Specialty :{Specialty}.");
-            Console.WriteLine($"Club_Id :{Club_Id.GetId}.");
+            Console.WriteLine($"Club_Id :{Club_Id.GetId()}.");
         }
         public void setClubId(List<Club> clubs)
         {
