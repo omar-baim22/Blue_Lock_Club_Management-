@@ -24,15 +24,18 @@ namespace blolok_club
 
         public Employee()
         {
+            ID++;
+            id = ID;
             setdata("employee");
             setJobTitle();
             setDepartment();
-            ID++;
-            id = ID;
+            
         }
         public int GetId() { return id; }
         public Employee(string jobTitle, string department)
         {
+            ID++;
+            id = ID;
             JobTitle = jobTitle;
             Department = department;
         }
@@ -40,7 +43,7 @@ namespace blolok_club
         public override void Display()
         {
             base.Display("employee");
-            Console.WriteLine($"ID:{GetId}.");
+            Console.WriteLine($"ID:{id}.");
             Console.WriteLine($"Job Title : {JobTitle}.");
             Console.WriteLine($"Department  : {Department}.");
         }
