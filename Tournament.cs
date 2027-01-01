@@ -35,10 +35,10 @@ namespace blolok_club
         public void Display()
         {
             Console.WriteLine("----Tournament information----");
-            Console.WriteLine($"ID :{GetId}.");
-            Console.WriteLine($"Name :{GetName}.");
-            Console.WriteLine($"Location :{GetSeason}.");
-            Console.WriteLine($"Club Id :{GetType}.");
+            Console.WriteLine($"ID :{GetId()}.");
+            Console.WriteLine($"Name :{GetName()}.");
+            Console.WriteLine($"season :{GetSeason()}.");
+            Console.WriteLine($"type :{GetTypeValue()}.");
         }
 
         public void SetName()
