@@ -220,17 +220,19 @@ namespace blolok_club
 
             ShowAll(list);
             Console.Write("Enter the ID of the item to remove: ");
-            int index;
-            Base.check(out index);
+            int id;
+            Base.check(out id);
 
-            if (index >= 0 && index < list.Count)
+            dynamic item = list.Find(x => x.GetId() == id);
+
+            if (item != null)
             {
-                list.RemoveAt(index);
-                Console.WriteLine("Item removed successfully!");
+               list.Remove(item);
+               Console.WriteLine("Item removed successfully!");
             }
             else
             {
-                Console.WriteLine("Invalid index!");
+               Console.WriteLine("Item not found!");
             }
             ReadKey();
         }
