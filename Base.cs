@@ -9,7 +9,7 @@ namespace blolok_club
       
        
 
-        public void Display() { }
+        public virtual void  Display() { }
         public static void wrong() { Console.WriteLine("Wrong number try agin"); }
         public static void check(out int a)
         {
