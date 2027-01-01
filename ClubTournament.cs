@@ -11,17 +11,27 @@ namespace blolok_club
 {
     internal class ClubTournament:Base
     {
+        private static int ID = 0;
+        private int id;
         private Club club_Id;
         private Tournament tournamentId;
 
+        
+        public int GetId()
+        {
+            return id;
+        }
+
         public ClubTournament()
         {
+            id = ++ID;
             setClubId(Program.clubs);
             setTournamentId(Program.tournaments);
         }
 
         public ClubTournament(Club club_Id, Tournament tournamentId)
         {
+            id = ++ID;
             this.club_Id = club_Id;
             this.tournamentId = tournamentId;
         }
