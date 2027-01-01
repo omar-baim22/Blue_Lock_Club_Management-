@@ -10,15 +10,21 @@ namespace blolok_club
 {
     internal class PlayerStats:Base
     {
+        private static int ID = 0;
+        private int id;
         private Player player_id;
         private Match match_id;
         private int goals;
         private int assists;
         private int yellowCards;
         private int redCards;
-
+        public int GetId()
+        {
+            return id;
+        }
         public PlayerStats()
         {
+            id = ++ID;
             setplayer(Program.players);
             setMath(Program.matches);
             SetGoals();
@@ -31,6 +37,7 @@ namespace blolok_club
 
         public PlayerStats(Player player_id, Match match_id, int goals, int assists, int yellowCards, int redCards)
         {
+            id = ++ID;
             this.player_id = player_id;
             this.match_id = match_id;
             this.goals = goals;
