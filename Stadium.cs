@@ -26,10 +26,10 @@ namespace blolok_club
         public void Display()
         {
             Console.WriteLine("----Stadium information----");
-            Console.WriteLine($"ID :{GetId}.");
-            Console.WriteLine($"Name :{getName}.");
-            Console.WriteLine($"Location :{getLocation}.");
-            Console.WriteLine($"Club Id :{Club_Id.GetId}.");
+            Console.WriteLine($"ID :{GetId()}.");
+            Console.WriteLine($"Name :{Stadium_name}.");
+            Console.WriteLine($"Location :{Stadium_location}.");
+            Console.WriteLine($"Club Id :{Club_Id.GetId()}.");
         }
         public int GetId()
         { return id; }
