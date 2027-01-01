@@ -49,8 +49,8 @@ namespace blolok_club
         public void Display()
         {
             Console.WriteLine("-----Player Stats-----");
-            Console.WriteLine($"player name :{player_id.getFullName}");
-            Console.WriteLine($"Match ID :{match_id.GetId}");
+            Console.WriteLine($"player name :{player_id.getFullName()}");
+            Console.WriteLine($"Match ID :{match_id.GetId()}");
             Console.WriteLine($"goals:{goals}");
             Console.WriteLine($"assists:{assists}");
             Console.WriteLine($"yellowCards:{yellowCards}");
